@@ -5,6 +5,10 @@
 
 Mock SAML is a free SAML 2.0 Identity Provider for testing SAML SSO integrations.
 
+This fork accepts any email address on both the standard and namespaced login
+endpoints; it does not restrict addresses to `example.com` or `example.org`.
+Passwords are not validated. Use it only for testing SAML integrations.
+
 ## Namespaces
 
 Try [Mock SAML](https://mocksaml.com/), our free hosted service. Whilst we use the root domain for our own testing you can create your own unique namespace by navigating to [https://mocksaml.com/namespace/any_name_of_your_choice](https://mocksaml.com/namespace/any_name_of_your_choice).
